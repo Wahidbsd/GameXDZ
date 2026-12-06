@@ -11,3 +11,4 @@ http://bladii-sport.live
 https://youssefelkahri.github.io/kage-updates/
 https://sports.highfly.to/configure#!catalogs
 # http://alwanlive.stream/?channel=1&server=1
+http://alwanlive.stream/?channel=2&server=1
